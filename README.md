@@ -87,7 +87,7 @@ A healthcare analytics project using a dataset with 17 sheets and 17 relational 
 - Performed data quality checks, duplicate detection, and missing-value analysis.
 - Applied joins, CTEs, subqueries, aggregate functions, and window functions.
 - Created SQL views, functions, and stored procedures.
-- Developed 10+ Power BI dashboards covering patients, appointments, admissions, doctor workload, laboratory operations, medicine inventory, and revenue.
+- Developed 3 Power BI dashboards covering patients, appointments, admissions, doctor workload, laboratory operations, medicine inventory, and revenue.
 
 🔗 **[View Healthcare Analytics Project](https://github.com/karthickm2909/Healthcare-Data-Analytics-project)**
 
